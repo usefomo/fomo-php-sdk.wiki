@@ -26,12 +26,15 @@ $client = new FomoClient('add_your_token_here'); // auth token can be found Fomo
 use Fomo\FomoEventBasic;
 $event = new FomoEventBasic();
 $event->event_type_tag = "add_your_event_type_tag_here"; // Event type tag is found on Fomo dashboard (Templates -> Template name)
+
+// this values will be dynamic from your website. Ensure they match the variable you are using on your templates.
 $event->title = "Test event";
 $event->first_name = "Ryan";
 $event->email_address = "ryan.kulp@usefomo.com"; // used to fetch Gravatar for notification image
 $event->ip_address = "128.177.108.102"; // used for extracting location parameters (city, province, country)
 $event->city = "New York City";
 $event->url = "https://www.usefomo.com";
+
 
 $fomoEvent = $client->createEvent($event);
 ```
