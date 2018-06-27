@@ -9,7 +9,7 @@ add to `functions.php`
 require_once(get_stylesheet_directory().'/Fomo/FomoClient.php');
 require_once(get_stylesheet_directory().'/Fomo/FomoEventBasic.php');
 require_once(get_stylesheet_directory().'/Fomo/FomoEvent.php');
-... more requires if your config need it ...
+... more requires if your config needs it ...
 ```
 Now we have Fomo's code able to use in your website. In this example, we will keep it simple and use it in a template view.
 
