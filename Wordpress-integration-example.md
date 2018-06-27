@@ -1,4 +1,4 @@
-This basic example to create Fomo event. Let's assume you are not using `composer` or another autoloader.
+This is a basic example to create Fomo event. Let's assume you are not using `composer` or another autoloader.
 
 Download `fomo-php-sdk`
 
